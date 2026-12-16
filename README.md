@@ -55,7 +55,7 @@ The global data integration market is estimated at **$17.6B–$24.2B in 2025** (
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub Stars_Count descending)*
+*(Sorted by GitHub_Stars_Count descending)*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Extensible workflow automation platform featuring 400+ pre-built SaaS/database nodes for low-code API webhook ingestion, polling syncs, and operational data routing.
