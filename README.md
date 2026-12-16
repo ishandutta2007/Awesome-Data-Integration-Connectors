@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Managed ELT data movement leader offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud data warehouses and lakehouses.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Hosted edition of the open-source ELT platform featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and streaming ELT platform uniting sub-second CDC database replication, SaaS API connectors, and cloud warehouse materialization.
-
-
-
-- **[Hevo Data](https://hevodata.com)**  
-
-  No-code automated data pipeline platform providing 150+ plug-and-play connectors, real-time CDC streaming, schema drift handling, and in-flight Python transformations.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native data integration and transformation platform combining visual ETL/ELT pipelines, SaaS connectors, and pushdown SQL/AI orchestration for Snowflake, Databricks, and BigQuery.
-
-
-
-- **[Deel Data Connectors & API Integrations](https://deel.com)**  
-
-  Global HR and payroll data integration ecosystem syncing employee, contractor, time-off, and compensation records across 100+ accounting, ERP, ATS, and BI platforms.
-
-
-
-- **[Rivery (Acquired by Boomi)](https://rivery.io)**  
-
-  Cloud SaaS ELT and workflow orchestration platform offering 200+ managed API connectors, custom Python/SQL logic steps, and automated data warehouse loading.
-
-
-
-- **[Portable](https://portable.io)**  
-
-  Long-tail cloud ELT connector specialist building and maintaining on-demand, hard-to-find SaaS API connectors for analytics teams.
-
-
-
-- **[Stitch (by Qlik)](https://stitchdata.com)**  
-
-  Developer-friendly cloud ETL service built on the open-source Singer specification for rapidly replicating SaaS and database sources into cloud warehouses.
-
-
-
-- **[Talend Cloud (by Qlik)](https://talend.com)**  
-
-  Enterprise data integration, quality, and API governance suite supporting hybrid cloud, big data, and legacy ERP/mainframe connectivity.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Deel Data Connectors & API Integrations](https://deel.com)** | Global HR and payroll data integration ecosystem syncing employee, contractor, time-off, and compensation records across 100+ accounting, ERP, ATS, and BI platforms. | **$49/month** (Contractor Management; API bundled; Core HR $5/employee/mo above 200) | **Free forever** for Core HRIS up to **200 employees** (includes API access with org-wide rate limits) | **$17.3B valuation** (~$1.3B–$1.5B ARR) |
+| **[Stitch (by Qlik)](https://stitchdata.com)** | Developer-friendly cloud ETL service built on the open-source Singer specification for rapidly replicating SaaS and database sources into cloud warehouses. | **$100/month** (Standard Plan, up to 5M rows/mo, 1 destination, 10 sources, 5 users) | **14-day free trial** with **unlimited row syncing** across all integrations (no permanent free tier) | **~$10B valuation** (Qlik; ~$650M–$750M+ revenue) |
+| **[Talend Cloud (by Qlik)](https://talend.com)** | Enterprise data integration, quality, and API governance suite supporting hybrid cloud, big data, and legacy ERP/mainframe connectivity. | **Starter Edition** (Qlik Talend Cloud capacity subscription, 25GB baseline; quote-based) | **14-day free trial** of Qlik Talend Cloud (no credit card required; no permanent free tier) | **~$10B valuation** (Qlik; ~$650M–$750M+ revenue) |
+| **[Fivetran](https://fivetran.com)** | Managed ELT data movement leader offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud data warehouses and lakehouses. | **Standard Plan** (consumption-based per-connection MAR pricing; free up to 500k MAR) | **Free forever** up to **500,000 MAR/month** (connections), **3,500 MAR/month** (activations), **5,000 MMR/month**; plus **14-day free trial** | **~$5.8B valuation** (~$300M+ standalone / ~$600M post-dbt merger ARR) |
+| **[Rivery (Acquired by Boomi)](https://rivery.io)** | Cloud SaaS ELT and workflow orchestration platform offering 200+ managed API connectors, custom Python/SQL logic steps, and automated data warehouse loading. | **$0.90 per BDU** (Boomi Data Unit / Rivery Credit, Pay-As-You-Go) | **14-day free trial** or **1,000 free usage credits** (~$1,200 value), whichever comes first | **~$4B valuation** (Boomi 2021 buyout; ~$1B ARR) |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native data integration and transformation platform combining visual ETL/ELT pipelines, SaaS connectors, and pushdown SQL/AI orchestration for Snowflake, Databricks, and BigQuery. | **~$2.00–$3.50 per credit** (Developer Tier pay-as-you-go, 1 developer user) | **14-day free trial** with **500 free usage credits** (no permanent free tier) | **$1.5B valuation** (~$90.1M revenue) |
+| **[Airbyte Cloud](https://airbyte.com)** | Hosted edition of the open-source ELT platform featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing. | **$10–$20/month** (Standard Plan base + volume-based credits) | **14-day free trial** with **400 free credits** (~100 GB of syncs; no permanent cloud free tier) | **$1.5B valuation** (~$18M–$20M ARR) |
+| **[Hevo Data](https://hevodata.com)** | No-code automated data pipeline platform providing 150+ plug-and-play connectors, real-time CDC streaming, schema drift handling, and in-flight Python transformations. | **$265/month** billed annually ($299/mo monthly, Starter Tier up to 5M events) | **Free forever** up to **1M events/month**, **5 users**, restricted free sources, 1-hour sync; plus **14-day free trial** | **~$500M est. valuation** (~$46M–$83M est. ARR) |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and streaming ELT platform uniting sub-second CDC database replication, SaaS API connectors, and cloud warehouse materialization. | **$0.50/GB** + connector task hours (Cloud pay-as-you-go above free tier) | **Free forever** (Developer Plan) up to **10 GB/month** and **2 connector instances**; plus **30-day free trial** when exceeded | **~$100M–$250M est. valuation** ($24M raised) |
+| **[Portable](https://portable.io)** | Long-tail cloud ELT connector specialist building and maintaining on-demand, hard-to-find SaaS API connectors for analytics teams. | **$500/month** (Basic Tier, unlimited data volume, per-flow pricing) | **14-day free trial** to test platform and connectors (no permanent free tier) | **$3.24M total funding** (early-stage private) |
 
 
 
